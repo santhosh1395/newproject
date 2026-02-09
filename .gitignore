@@ -1,0 +1,10 @@
+# PostgreSQL portable binaries & data
+inventory_saas_v1/DATABASE/pgsql/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Env files
+.env
